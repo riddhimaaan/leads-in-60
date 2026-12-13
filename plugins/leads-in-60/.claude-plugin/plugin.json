@@ -1,0 +1,10 @@
+{
+  "name": "leads-in-60",
+  "version": "0.1.0",
+  "description": "Paste your website, get 25 B2B leads: companies that need what you sell now, the right person, a checked work email, and an email, LinkedIn DM and follow-up for each. Data comes from your own Treg account.",
+  "author": {
+    "name": "Riddhiman Bania"
+  },
+  "keywords": ["leads", "prospecting", "outbound", "cold email", "b2b", "sales"],
+  "license": "MIT"
+}

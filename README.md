@@ -1,5 +1,27 @@
 # Leads in 60
 
+## Use it as a Claude plugin (easiest)
+
+Paste your website and Claude finds 25 companies that need what you sell right now, the right person at
+each, a checked work email, and an email, LinkedIn DM and follow-up for every lead. No server to run,
+no AI key: you only need Claude and a [Treg](https://treg.to) account (new accounts get $1 free credit;
+a run costs about $0.40 to $0.80).
+
+**Claude app (desktop or claude.ai):** Customize -> Plugins -> Add marketplace -> `riddhimaaan/leads-in-60`,
+then install **leads-in-60**.
+
+**Claude Code:** paste into your terminal:
+
+```
+claude plugin install leads-in-60 --marketplace riddhimaaan/leads-in-60
+```
+
+Then connect Treg once (Claude app: Settings -> Connectors -> treg -> Connect; Claude Code: `/mcp` ->
+treg -> Authenticate) and ask: *"Find me 25 leads for https://yourcompany.com"*.
+Details: [plugins/leads-in-60/README.md](plugins/leads-in-60/README.md).
+
+## The web app (self-hosted)
+
 Paste your website. About 60 seconds later you get 25 companies that need what you sell now. Each one comes with:
 
 - the right person to contact and their verified email

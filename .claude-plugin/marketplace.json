@@ -1,0 +1,17 @@
+{
+  "name": "leads-in-60",
+  "owner": {
+    "name": "Riddhiman Bania"
+  },
+  "metadata": {
+    "description": "Find B2B buyers from your website: companies that need what you sell now, the right person, a checked email and outreach copy."
+  },
+  "plugins": [
+    {
+      "name": "leads-in-60",
+      "source": "./plugins/leads-in-60",
+      "description": "Paste your website, get 25 B2B leads with the right person, a checked email and ready-to-send copy. Data comes from your own Treg account.",
+      "version": "0.1.0"
+    }
+  ]
+}
